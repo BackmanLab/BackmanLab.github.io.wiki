@@ -2,10 +2,10 @@
 
 This is the place to look for information about standard procedures in the lab.
 
-### Microscopes
+### Instruments
 [[General Information|GeneralSystemInfo]]  
 [[LCPWS1|LCPWS1]]  
-[[LCPWS2|LCPWS2]]  
+[[LCPWS2|Instruments_LCPWS2]]  
 [[LCPWS3|LCPWS3]]  
 [[STORM|STORM]]  
 
